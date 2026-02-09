@@ -85,9 +85,13 @@ Choose an option from the menu:
 Option	Action
 
 1	Show IP Address
+
 2	Show System Information
+
 3	View Temporary Files
+
 4	Check Internet Connection
+
 5	Exit Toolkit
 
 
