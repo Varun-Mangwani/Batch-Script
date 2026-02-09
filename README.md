@@ -68,8 +68,11 @@ Sends ping request to verify active connection.
 🚀 Installation
 
 git clone https://github.com/Varun-Mangwani/Batch-Script.git
+
 cd Batch-Script
+
 chmod +x Network-Tlkt.sh
+
 ./Network-Tlkt.sh
 
 
